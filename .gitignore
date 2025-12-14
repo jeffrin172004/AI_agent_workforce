@@ -1,0 +1,43 @@
+# --- General Operating System Files ---
+.DS_Store
+.vscode/  # Optional: ignore VS Code settings if not shared
+
+# --- Django/Python Backend Ignore List ---
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.venv/             # Ignore the Python virtual environment folder
+venv/              # Ignore the Python virtual environment folder
+AI_workforce_env
+/media             # User-uploaded files (should not be tracked)
+/static_collected  # Files collected by collectstatic
+/db.sqlite3        # Ignore the local SQLite database file
+
+# Environment Variables
+.env
+*.env
+
+# Django specific
+/ai_workforce_project/settings_local.py # If you use a local settings file
+
+# --- React/Vite Frontend Ignore List ---
+# Node modules
+/ai_workforce_frontend/node_modules
+
+# Build output
+/ai_workforce_frontend/dist
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment Variables (sensitive keys)
+/ai_workforce_frontend/.env
+/ai_workforce_frontend/.env.local
+

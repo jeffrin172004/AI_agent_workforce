@@ -1,0 +1,9 @@
+Django>=4.2
+djangorestframework
+celery
+redis
+openai
+django-cors-headers
+python-dotenv
+mysqlclient
+djangorestframework-simplejwt
